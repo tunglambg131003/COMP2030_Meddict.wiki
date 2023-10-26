@@ -5,7 +5,7 @@ When you started develop the project, you can follow this guide:
 1. Clone the repository.
 2. Follow the mentioned [Installation Guide](https://github.com/tunglambg131003/COMP2030_Meddict#-installation). 
 
-At this step, you can call the client's search API at [`\search`](). 
+At this step, you can call the client's search API at [`\search`](https://github.com/tunglambg131003/COMP2030_Meddict/wiki/API-Documentation/#search-search-possible-words-from-a-pattern). 
 
 ## Import testing data.
 
@@ -28,7 +28,7 @@ This command will authorize the database based on the environment variables that
 localhost:8081
 ```
 
-And using the username:password `mexpress:mexpress` to view the sample data.
+And using the username:password `mexpress:mexpress` to view the sample data by MongoExpress.
 
 ## API Testing
 
