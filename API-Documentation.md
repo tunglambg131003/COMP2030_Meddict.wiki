@@ -29,8 +29,6 @@ The return values will be a JSON array. Each of the element has this form:
 | `vn`                | string | Vietnamese version                     |
 | `word_type`         | string | English word types (see more below)    |
 | `word_type_vn`      | string | Vietnamese word types (see more below) | 
-| `en_sound_location` | string | URL to the English sound               |
-| `vn_sound_location` | string | URL to the Vietnamese sound            |
 | `illustration_link` | string | URL to the illustration string         |
 
 For example, for the query of `cây` in `vn`:
